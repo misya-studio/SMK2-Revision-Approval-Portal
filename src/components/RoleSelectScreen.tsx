@@ -169,7 +169,7 @@ export const RoleSelectScreen: React.FC = () => {
         {/* Compact Brand Header */}
         <div className="flex flex-col items-center text-center">
           <img
-            src="/assets/sks-esdm-logos.png"
+            src="./assets/sks-esdm-logos.png"
             alt="PT. SKS Listrik Kalimantan | Kementerian ESDM"
             className="h-9 w-auto object-contain select-none"
             draggable={false}

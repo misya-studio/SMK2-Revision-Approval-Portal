@@ -37,7 +37,7 @@ const PortalShell: React.FC = () => {
     return (
       <div className="min-h-screen bg-[#F4F6F9] flex flex-col items-center justify-center gap-4 p-4">
         <img
-          src="/assets/sks-esdm-logos.png"
+          src="./assets/sks-esdm-logos.png"
           alt="PT. SKS Listrik Kalimantan | Kementerian ESDM"
           className="h-11 w-auto object-contain animate-pulse"
         />

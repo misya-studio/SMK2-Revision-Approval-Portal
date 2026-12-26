@@ -106,7 +106,7 @@ export const Sidebar: React.FC<SidebarProps> = ({ mobileOpen, onCloseMobile }) =
               </span>
             ) : (
               <img
-                src="/assets/sks-esdm-logos.png"
+                src="./assets/sks-esdm-logos.png"
                 alt="PT. SKS Listrik Kalimantan | Kementerian ESDM"
                 className="h-8 w-auto object-contain select-none"
                 draggable={false}

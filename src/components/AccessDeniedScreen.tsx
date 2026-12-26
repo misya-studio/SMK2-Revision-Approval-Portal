@@ -40,7 +40,7 @@ export const AccessDeniedScreen: React.FC = () => {
       <div className="w-full max-w-[360px] bg-white border border-[#E2E8F0] rounded-2xl shadow-[0_8px_24px_rgba(11,20,38,0.05)] px-5 py-6 text-center space-y-4">
         <div className="flex justify-center">
           <img
-            src="/assets/sks-esdm-logos.png"
+            src="./assets/sks-esdm-logos.png"
             alt="PT. SKS Listrik Kalimantan | Kementerian ESDM"
             className="h-9 w-auto object-contain select-none"
             draggable={false}

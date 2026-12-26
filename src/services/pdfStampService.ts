@@ -4,7 +4,7 @@ import { PDFDocument, degrees } from 'pdf-lib';
 
 pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorkerUrl;
 
-export const PLANT_HEAD_STAMP_URL = '/assets/plant-head-stamp.png';
+export const PLANT_HEAD_STAMP_URL = './assets/plant-head-stamp.png';
 
 /**
  * Normalized placement relative to rendered Page 1 dimensions (top-left origin, 0..1).

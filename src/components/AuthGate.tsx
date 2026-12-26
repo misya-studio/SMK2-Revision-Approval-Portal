@@ -43,7 +43,7 @@ export const AuthGate: React.FC = () => {
         {/* Dual Corporate & Government Logo Header */}
         <div className="flex justify-center mb-4">
           <img
-            src="/assets/sks-esdm-logos.png"
+            src="./assets/sks-esdm-logos.png"
             alt="PT. SKS Listrik Kalimantan | Kementerian ESDM"
             className="h-9 w-auto object-contain select-none"
             draggable={false}
